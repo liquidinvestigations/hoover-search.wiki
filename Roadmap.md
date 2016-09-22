@@ -1,0 +1,59 @@
+## ui
+* Make it easy to work on UI code using the demo server as backend
+* Filter by `filetype`, `language`
+* Click on email address to make new search
+* Browse tree of files
+* Higher-order search
+  * Batch search
+  * Use list of terms from external source (e.g. gist file)
+  * Venn diagram to see overlap between sets of search results
+* Visualize search results breakdown by filetype, language, collection,
+  timeline
+* Permalinks with md5 and sha1
+
+## backend
+* Replace `rev` with timestamp of last digest
+  * Allow minor digest updates that don't change timestamp
+* Parents and containers
+  * New field `container_id`, links to parent archive/email or top-level folder
+    in the collection
+  * Data migration so that `parent_id` points to parent folder
+  * Remove `path` field and calculate value on the fly?
+* Generalize access to dataset repositories
+  * Read files from HTTP server in addition to local filesystem (WebDAV?)
+  * Handle multiple datasets with same snoop instance
+* Refactor worker API
+  * Expose a single function: digest a set of documents
+  * `./manage.py digestqueue` should report how many jobs it created
+  * `./manage.py retry digest` to reset `started` flag on jobs
+* Metrics for kibana
+  * Finished jobs (fields: queue name, data, start time, duration, success)
+  * System metrics (load, cpu, swap, disk free, memory of various services) -
+    use code from github.com/python-diamond/Diamond/tree/master/src/collectors
+* Descriptive search errors in UI (e.g. elasticsearch is down, query syntax error)
+* Extract file upload code to `hoover.contrib.uploads`
+* Package for PyPI
+  * `pip install Hoover-Snoop[twofactor]`
+  * `SNOOP_SETTINGS=settings.py snoop serve -t 2` (run with waitress, 2 threads)
+* Collection access
+  * Map groups instead of users
+  * Access types: *anybody*, *all logged-in users*, *users in a group*
+* Set `filetype` for image and video files
+* Detect email threads and tag all emails with a *thread-id* value
+  (https://cr.yp.to/immhf/thread.html)
+* Import CSV file, one document per row
+
+## demo datasets
+* Restore 5secunde integration
+* Romanian gazette (MOFs)
+* Luxembourg gazette
+* US Embassy Cables
+* [Enron dataset](https://www.cs.cmu.edu/~./enron/)
+* OpenCorporates
+* EU tenders from TED
+* Offshore Leaks
+
+## meta
+* Narrative overview docs
+* Travis
+* Auto deploy demo server when github master is updated
