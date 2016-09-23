@@ -46,7 +46,7 @@
 * Detect email threads and tag all emails with a *thread-id* value
   (https://cr.yp.to/immhf/thread.html)
 * Import CSV file, one document per row
-* Detect entities (names, IBANs, emails, etc); normalize and index them separately
+* Detect entities (names, IBANs, emails, etc); normalize and index them separately or use custom tokenizer
 
 ## demo datasets
 * Restore 5secunde integration
