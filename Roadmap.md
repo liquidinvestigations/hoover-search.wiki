@@ -2,18 +2,18 @@
 * Make it easy to work on UI code using the demo server as backend
 * Allow text selection in search results
 * Filter by `date`, `filetype`, `language`
-* Links to possible searches
-  * Email address
-  * Names of people and companies
-  * Bank accounts, phone numbers
 * Browse tree of files
+* Visualize search results breakdown by filetype, language, collection,
+  timeline
 * Higher-order search
   * Batch search
   * Use list of terms from external source (e.g. gist file)
   * Venn diagram to see overlap between sets of search results
-* Visualize search results breakdown by filetype, language, collection,
-  timeline
 * Permalinks with md5 and sha1
+* Links to possible searches
+  * Email address
+  * Names of people and companies
+  * Bank accounts, phone numbers
 
 ## backend
 * Replace `rev` with timestamp of last digest
