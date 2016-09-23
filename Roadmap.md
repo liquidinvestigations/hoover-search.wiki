@@ -1,10 +1,11 @@
 ## ui
 * Make it easy to work on UI code using the demo server as backend
 * Allow text selection in search results
+* After choosing number of results from dropdown, auto-perform new search
 * Filter by `date`, `filetype`, `language`
+* Sort results by relevance, newest, oldest
 * Browse tree of files
-* Visualize search results breakdown by filetype, language, collection,
-  timeline
+* Visualize search results breakdown by filetype, language, collection, date histogram
 * Higher-order search
   * Batch search
   * Use list of terms from external source (e.g. gist file)
@@ -14,13 +15,16 @@
   * Email address
   * Names of people and companies
   * Bank accounts, phone numbers
+* Clipboard
+  * Highlight entities, add them to clipboard with one click
+  * Use clipboard to make batch searches
 
 ## backend
+* Detect language for all documents
 * Replace `rev` with timestamp of last digest
   * Allow minor digest updates that don't change timestamp
 * Parents and containers
-  * New field `container_id`, links to parent archive/email or top-level folder
-    in the collection
+  * New field `container_id`, links to parent archive/email or top-level folder in the collection
   * Data migration so that `parent_id` points to parent folder
   * Remove `path` field and calculate value on the fly?
 * Generalize access to dataset repositories
@@ -32,8 +36,7 @@
   * `./manage.py retry digest` to reset `started` flag on jobs
 * Metrics for kibana
   * Finished jobs (fields: queue name, data, start time, duration, success)
-  * System metrics (load, cpu, swap, disk free, memory of various services) -
-    use code from github.com/python-diamond/Diamond/tree/master/src/collectors
+  * System metrics (load, cpu, swap, disk free, memory of various services) - use code from github.com/python-diamond/Diamond/tree/master/src/collectors
 * Descriptive search errors in UI (e.g. elasticsearch is down, query syntax error)
 * Extract file upload code to `hoover.contrib.uploads`
 * Package for PyPI
@@ -43,10 +46,9 @@
   * Map groups instead of users
   * Access types: *anybody*, *all logged-in users*, *users in a group*
 * Set `filetype` for image and video files
-* Detect email threads and tag all emails with a *thread-id* value
-  (https://cr.yp.to/immhf/thread.html)
+* Detect email threads and tag all emails with a *thread-id* value (https://cr.yp.to/immhf/thread.html)
 * Import CSV file, one document per row
-* Detect entities (names, IBANs, emails, etc); normalize and index them separately or use custom tokenizer
+* Detect entities (names, IBANs, emails, phone numbers, websites, etc); normalize and index them separately or use custom tokenizer
 
 ## demo datasets
 * Restore 5secunde integration
