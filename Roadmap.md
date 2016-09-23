@@ -1,8 +1,11 @@
 ## ui
 * Make it easy to work on UI code using the demo server as backend
 * Allow text selection in search results
-* Filter by `filetype`, `language`
-* Click on email address to make new search
+* Filter by `date`, `filetype`, `language`
+* Links to possible searches
+  * Email address
+  * Names of people and companies
+  * Bank accounts, phone numbers
 * Browse tree of files
 * Higher-order search
   * Batch search
@@ -43,6 +46,7 @@
 * Detect email threads and tag all emails with a *thread-id* value
   (https://cr.yp.to/immhf/thread.html)
 * Import CSV file, one document per row
+* Detect entities (names, IBANs, emails, etc); normalize and index them separately
 
 ## demo datasets
 * Restore 5secunde integration
