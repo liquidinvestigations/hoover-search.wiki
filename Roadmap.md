@@ -1,5 +1,6 @@
 ## ui
 * Make it easy to work on UI code using the demo server as backend
+* Allow text selection in search results
 * Filter by `filetype`, `language`
 * Click on email address to make new search
 * Browse tree of files
