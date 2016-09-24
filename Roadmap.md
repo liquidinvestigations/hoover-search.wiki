@@ -6,11 +6,16 @@
 * Sort results by relevance, newest, oldest
 * Browse tree of files
 * Visualize search results breakdown by filetype, language, collection, date histogram
+* Show document's word count in search results
+* In the collections sidebar menu, show number of documents for each
+* Render document page from hoover-search (it's currently rendered by hoover-snoop)
 * Higher-order search
   * Batch search
   * Use list of terms from external source (e.g. gist file)
   * Venn diagram to see overlap between sets of search results
-* Permalinks with md5 and sha1
+* Permalinks with document id, md5 and sha1
+  * If multiple documents share the same hash, present a menu with all of them
+  * All permalink versions should contain `<link rel=canonical>` pointing to the document id permalink
 * Links to possible searches
   * Email address
   * Names of people and companies
@@ -18,6 +23,11 @@
 * Clipboard
   * Highlight entities, add them to clipboard with one click
   * Use clipboard to make batch searches
+* Collection details page
+  * Name, description
+  * Who owns and hosts the collection (collections can be indexed from a remote server hosted by someone else)
+  * How many documents; breakdown by filetype, language, document dates (a few buckets of values, for example: "2013, 2014, 2015" or "May, June, July, August 2015" or "26 to 29, July 2015"), source (e.g. if the collection contains news articles from multiple publishers)
+  * How to download the whole collection or import it into your own hoover
 
 ## backend
 * Detect language for all documents
