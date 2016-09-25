@@ -2,8 +2,8 @@
 * ~~Make it easy to work on UI code using the demo server as backend~~
 * ~~Allow text selection in search results~~
 * ~~After choosing number of results from dropdown, auto-perform new search~~
+* ~~Sort results by relevance, newest, oldest~~
 * Filter by `date`, `filetype`, `language`
-* Sort results by relevance, newest, oldest
 * Browse tree of files
 * Visualize search results breakdown by filetype, language, collection, date histogram
 * Show document's word count in search results
