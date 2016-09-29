@@ -3,6 +3,7 @@
 * ~~Allow text selection in search results~~
 * ~~After choosing number of results from dropdown, auto-perform new search~~
 * ~~Sort results by relevance, newest, oldest~~
+* Cache `app.js` (use webpack-generated hash and cache forever?)
 * Visual indication that document preview (in the search results page) is loading
 * Auto-load hypothesis on document preview page
 * Filter by `date`, `filetype`, `language`
