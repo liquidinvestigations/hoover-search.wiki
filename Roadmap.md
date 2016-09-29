@@ -3,13 +3,19 @@
 * ~~Allow text selection in search results~~
 * ~~After choosing number of results from dropdown, auto-perform new search~~
 * ~~Sort results by relevance, newest, oldest~~
+* Visual indication that document preview (in the search results page) is loading
+* Auto-load hypothesis on document preview page
 * Filter by `date`, `filetype`, `language`
 * Browse tree of files
 * Visualize search results breakdown by filetype, language, collection, date histogram
 * Show document's word count in search results
 * In the collections sidebar menu, show number of documents for each
 * Render document page from hoover-search (it's currently rendered by hoover-snoop)
+* Email threads
+  * Tag all emails in a thread with the same ID
+  * Create a meta-document for the whole thread, show it in the search results instead of all the emails
 * Higher-order search
+  * Fold quoted text in message replies when showing the whole thread
   * Batch search
   * Use list of terms from external source (e.g. gist file)
   * Venn diagram to see overlap between sets of search results
@@ -30,6 +36,9 @@
   * How to download the whole collection or import it into your own hoover
 
 ## backend
+* Log in with privacyidea (rest api) and/or yubikey aes algorithm
+* Show collections django admin page even if elasticsearch is down
+* `./run` script for snoop that starts on port `8001` by default
 * Detect language for all documents
 * Replace `rev` with timestamp of last digest
   * Allow minor digest updates that don't change timestamp
