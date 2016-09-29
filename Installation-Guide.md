@@ -1,0 +1,23 @@
+# Introduction
+Hoover is based on two main applications : 
+
+* [Snoop](https://github.com/hoover/snoop) for indexing files data and metadata
+* [Search](https://github.com/hoover/search) for performing queries in the index. The search user interface is set in a separated project : [UI](https://github.com/hoover/ui) 
+
+The two apps might be installed on the same server, as well as the databases they relate to. 
+
+# Requirements
+
+* Python 3.4 + `virtualenv` (strongly recommended)
+* PostgreSQL 9.x 
+* Elasticsearch 2.x 
+
+# Prerequisites
+
+## PostgreSQL databases
+
+Two databases must be created on the PostgreSQL server : 
+
+* `hoover-snoop` : will contain a list of imported file, and the processing queue 
+* `hoover-search`: TODO explain what it contains 
+
