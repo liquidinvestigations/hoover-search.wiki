@@ -11,7 +11,7 @@
 * Visualize search results breakdown by filetype, language, collection, date histogram
 * Show document's word count in search results
 * In the collections sidebar menu, show number of documents for each
-* Render document page from hoover-search (it's currently rendered by hoover-snoop)
+* Render document page from hoover-ui (it's currently rendered by hoover-snoop)
 * Email threads
   * Tag all emails in a thread with the same ID
   * Create a meta-document for the whole thread, show it in the search results instead of all the emails
