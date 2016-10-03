@@ -6,6 +6,7 @@
 * Cache `app.js` (use webpack-generated hash and cache forever?)
 * Visual indication that document preview (in the search results page) is loading
 * Auto-load hypothesis on document preview page
+* Group results by hash (maybe use elasticsearch [field collapsing](https://www.elastic.co/guide/en/elasticsearch/guide/current/top-hits.html)?)
 * Filter by `date`, `filetype`, `language`
 * Browse tree of files
 * Visualize search results breakdown by filetype, language, collection, date histogram
