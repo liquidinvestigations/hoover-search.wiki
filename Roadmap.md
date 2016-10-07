@@ -38,6 +38,7 @@
   * How to download the whole collection or import it into your own hoover
 
 ## backend
+* Scan indexed files for viruses
 * Log in with privacyidea (rest api) and/or yubikey aes algorithm
 * Show collections django admin page even if elasticsearch is down
 * `./run` script for snoop that starts on port `8001` by default
