@@ -86,3 +86,5 @@
 * Narrative overview docs
 * Travis
 * Auto deploy demo server when github master is updated
+* [[Installation package|Package]] modelled after homebrew
+* [[Embedding solution|Embed]] to help with publishing
