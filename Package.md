@@ -9,3 +9,5 @@ This is a proposal for creating an easy-to-install package for Hoover. It's mode
    hoover snoop create my_collection_name path/to/data/dump
    hoover search register my_collection_name
    ```
+* To run snoop commands on a given collection: `hoover snoop run my_collection_name worker digest`
+* The packager probably needs to keep some state about which snoop instances are set up. This can be a json file that is updated by the `hoover` command.
