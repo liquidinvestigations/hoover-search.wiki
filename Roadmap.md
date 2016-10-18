@@ -3,7 +3,7 @@
 * ~~Allow text selection in search results~~
 * ~~After choosing number of results from dropdown, auto-perform new search~~
 * ~~Sort results by relevance, newest, oldest~~
-* Cache `app.js` (use webpack-generated hash and cache forever?)
+* ~~Cache `app.js` (use webpack-generated hash and cache forever?)~~
 * ~~Loading indicator for search results and document preview~~
 * Auto-load hypothesis on document preview page
 * Group results by hash (maybe use elasticsearch [field collapsing](https://www.elastic.co/guide/en/elasticsearch/guide/current/top-hits.html)?)
