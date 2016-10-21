@@ -9,6 +9,7 @@
 - [ ] Render document tree (ui) mockups: [in search page](https://github.com/hoover/design/blob/master/v2/6_file-tree.png), [in document preview](https://github.com/hoover/design/blob/master/v2/7_original-file.png)
 
 ### Vairous UI improvements
+- [ ] Separate scroll boxes for search results and document preview
 - [ ] Highlight the document that's currently being previewed
 - [ ] Click on the search icon to perform a search
 - [ ] For images, the document preview should load the image, if it's not too large
