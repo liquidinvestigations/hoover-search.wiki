@@ -1,16 +1,23 @@
 ### Filter search results
-- [ ] Filter by `date`, `filetype`, `language` (ui)
+- [ ] Filter by `date`, `filetype`, `language`, `gpg` (ui)
+- [ ] Make a new search every time the filters change (ui)
 
-### Browse tree of files
+### Unify search and document preview
 - [x] Serve json data for a document (snoop)
 - [x] Serve `doc.html` from ui so that documents are rendered by the front-end app (ui, search)
+- [ ] Style the document preview (see mockups) (ui)
 - [ ] Render document tree (ui) mockups: [in search page](https://github.com/hoover/design/blob/master/v2/6_file-tree.png), [in document preview](https://github.com/hoover/design/blob/master/v2/7_original-file.png)
 
-### Hypothesis
+### Vairous UI improvements
+- [ ] Highlight the document that's currently being previewed
+- [ ] Click on the search icon to perform a search
+- [ ] For images, the document preview should load the image, if it's not too large
+- [ ] Make it easy to copy text from document preview
 - [ ] Embed hypothesis javascript snippet in document preview (ui)
 
 ### Deduplicate search results
 - [ ] Group results by hash (maybe use elasticsearch [field collapsing](https://www.elastic.co/guide/en/elasticsearch/guide/current/top-hits.html)?) (ui)
+- [ ] Find all occurences of duplicates for a document (ui)
 
 ### Email threads
 - [ ] Tag all emails in a thread with the same ID (https://cr.yp.to/immhf/thread.html) (snoop)
@@ -36,7 +43,6 @@
 - System metrics (load, cpu, swap, disk free, memory of various services) - use code from github.com/python-diamond/Diamond/tree/master/src/collectors
 - Collection access permissions - map groups instead of users (search)
 - Set `filetype` for image and video files (snoop)
-- Detect entities (names, IBANs, emails, phone numbers, websites, etc); normalize and index them separately or use custom tokenizer (snoop)
 
 ### Datasets for demo server
 - [ ] 5secunde
@@ -53,6 +59,13 @@
 * Auto deploy demo server when github master is updated
 * [[Installation package|Package]] modelled after homebrew
 * [[Embedding solution|Embed]] to help with publishing
+
+### To be discussed
+- Remember which documents were visited/previewed
+- Detect entities (names, IBANs, emails, phone numbers, websites, authors of documents/PDFs, etc); normalize and index them separately or use custom tokenizer; make it easy to search for them
+- Have an aproximate/similar results feature, suggestions (like Google)
+- Compare up to 3 documents in the same screen
+- Download emails as PDF
 
 ### Higher-order search (TBD)
 - Batch search
