@@ -2,6 +2,11 @@
 - [ ] Filter by `date`, `filetype`, `language`, `gpg` (ui)
 - [ ] Make a new search every time the filters change (ui)
 
+### Visualize results
+- [x] pie chart by filetype
+- [ ] pie chart by language
+- [ ] date histogram
+
 ### Unify search and document preview
 - [x] Serve json data for a document (snoop)
 - [x] Serve `doc.html` from ui so that documents are rendered by the front-end app (ui, search)
@@ -90,7 +95,6 @@
 * ~~Sort results by relevance, newest, oldest~~
 * ~~Cache `app.js` (use webpack-generated hash and cache forever?)~~
 * ~~Loading indicator for search results and document preview~~
-* ~~Visualize search results breakdown by filetype, language, collection, date histogram~~
 * ~~Show document's word count in search results~~
 * ~~New field `parent_id`, links to parent archive/email or top-level folder in the collection~~
 * ~~Metrics for jobs (fields: queue name, data, start time, duration, success)~~
