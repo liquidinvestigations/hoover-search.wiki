@@ -54,8 +54,8 @@
 - [ ] 5secunde
 - [ ] Romanian gazette (MOFs)
 - [ ] Luxembourg gazette
-- [ ] US Embassy Cables
-- [ ] [Enron dataset](https://www.cs.cmu.edu/~./enron/)
+- [x] US Embassy Cables
+- [x] [Enron dataset](https://www.cs.cmu.edu/~./enron/)
 - [ ] OpenCorporates
 - [ ] EU tenders from TED
 - [ ] Offshore Leaks
