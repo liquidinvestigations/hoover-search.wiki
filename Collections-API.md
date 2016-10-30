@@ -62,7 +62,7 @@ For the current URL scheme of hoover-snoop, the metadata URL for collection `foo
 ```
 
 This leaves open the question of viewing OCRed documents and downloading `.msg` emails as `.eml`. Perhaps they should be returned as an extra top-level object in the digest response:
-```
+```json
 {
   "id": "1234",
   "modified": "2016-10-30T15:04:05.801Z",
