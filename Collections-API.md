@@ -28,7 +28,7 @@ GET on that URL returns a JSON document with metadata:
 }
 ```
 
-hoover-search can poll the `latest` URL, say every 10 minutes, to pull in new and updated documents. Of course, it should first fetch the collection top-level URL, in case `latest` has changed :)
+hoover-search can poll the `latest` URL, say every 10 minutes, to index new/updated documents. Of course, it should first fetch the collection top-level URL, in case the `latest` URL has changed :)
 
 The first document, `file/one.pdf` (applying the `digest/{id}` template, it resolves to `https://example.com/foo/digest/file/one.pdf`), returns:
 ```json
