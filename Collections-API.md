@@ -57,7 +57,7 @@ For the current URL scheme of hoover-snoop, the metadata URL for collection `foo
   "description": "some long text here, perhaps markdown?",
   "documents": "latest",
   "urls": {
-    "digest": "doc/{id}/json",
+    "data": "doc/{id}/json",
     "raw": "doc/{id}/raw/{digest.filename}"
   }
 }
