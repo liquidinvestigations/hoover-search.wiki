@@ -21,10 +21,10 @@ GET on that URL returns a JSON document with metadata:
 {
   "timestamp": "2016-10-30T15:04:05.801Z",
   "documents": {
-    "file/one.pdf":  "2016-10-30T15:04:05.801Z",
-    "email/two.eml": "2016-10-30T15:04:02.320Z"
+    "12741": "2016-10-30T15:04:04.320Z",
+    "12742": "2016-10-30T15:04:05.801Z"
   },
-  "next": "latest?from=2016-10-30T15:04:02.320Z"
+  "next": "latest?from=2016-10-30T15:03:01.983Z"
 }
 ```
 
