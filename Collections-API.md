@@ -11,10 +11,7 @@ GET on that URL returns a JSON document with metadata:
   "name": "The collection named Foo!",
   "description": "some long text here, perhaps markdown?",
   "feed": "latest",
-  "urls": {
-    "data": "data/{id}",
-    "raw": "raw/{digest.filename}"
-  }
+  "data_urls": "data/{id}"
 }
 ```
 
@@ -48,18 +45,13 @@ The first document, `file/one.pdf` (applying the `data/{id}` template, it resolv
 
 hoover-search will send the `digest` object to elasticsearch. The index will be `foo` (by default, the collection's slug, but it can be customized), the document type will be `hooverdoc`, and the id will be `file/one.pdf`.
 
-The raw document is obtained by replacing `digest.filename` into `raw/{digest.filename}` which yields `https://example.com/foo/raw/file/one.pdf`.
-
 For the current URL scheme of hoover-snoop, the metadata URL for collection `foo` can be `http://localhost:8000/foo/`:
 ```json
 {
   "name": "The collection named Foo!",
   "description": "some long text here, perhaps markdown?",
-  "documents": "latest",
-  "urls": {
-    "data": "doc/{id}/json",
-    "raw": "doc/{id}/raw/{digest.filename}"
-  }
+  "feed": "latest",
+  "data_urls": "doc/{id}/json"
 }
 ```
 
@@ -70,9 +62,10 @@ This leaves open the question of viewing OCRed documents and downloading `.msg` 
   "modified": "2016-10-30T15:04:05.801Z",
   "digest": "...",
   "views": {
+    "Raw": "doc/1234/raw/email_807321.msg",
     "OCR source 1": "doc/1234/ocr/s1",
     "OCR source 2": "doc/1234/ocr/s2",
-    "Download as .eml": "doc/1234/eml/msg_807321.eml"
+    "Download as .eml": "doc/1234/eml/email_807321.eml"
   }
 }
 ```
