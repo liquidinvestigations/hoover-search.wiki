@@ -12,7 +12,7 @@ GET on that URL returns a JSON document with metadata:
   "description": "some long text here, perhaps markdown?",
   "feed": "latest",
   "urls": {
-    "document": "data/{id}",
+    "data": "data/{id}",
     "raw": "raw/{digest.filename}"
   }
 }
