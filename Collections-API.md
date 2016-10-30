@@ -51,7 +51,7 @@ For the current URL scheme of hoover-snoop, the metadata URL for collection `foo
   "name": "The collection named Foo!",
   "description": "some long text here, perhaps markdown?",
   "feed": "latest",
-  "data_urls": "doc/{id}/json"
+  "data_urls": "{id}/json"
 }
 ```
 
@@ -62,10 +62,10 @@ This leaves open the question of viewing original documents, OCRed files, and do
   "modified": "2016-10-30T15:04:05.801Z",
   "digest": "...",
   "views": [
-    {"slug": "raw", "name": "Raw", "url": "doc/1234/raw/email_807321.msg"},
-    {"slug": "ocr-s1", "name": "OCR source 1", "url": "doc/1234/ocr/s1"},
-    {"slug": "ocr-s2", "name": "OCR source 2", "url": "doc/1234/ocr/s2"},
-    {"slug": "eml", "name": "Raw", "url""as .eml": "doc/1234/eml/email_807321.eml"}
+    {"slug": "raw", "name": "Raw", "url": "1234/raw/email_807321.msg"},
+    {"slug": "ocr-s1", "name": "OCR source 1", "url": "1234/ocr/s1"},
+    {"slug": "ocr-s2", "name": "OCR source 2", "url": "1234/ocr/s2"},
+    {"slug": "eml", "name": "Raw", "url""as .eml": "1234/eml/email_807321.eml"}
   ]
 }
 ```
