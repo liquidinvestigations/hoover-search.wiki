@@ -11,7 +11,7 @@ GET on that URL returns a JSON document with metadata:
   "name": "The collection named Foo!",
   "description": "some long text here, perhaps markdown?",
   "feed": "latest",
-  "data_urls": "data/{id}"
+  "data_urls": "data/{id}.json"
 }
 ```
 
@@ -29,7 +29,7 @@ GET on that URL returns a JSON document with metadata:
 
 hoover-search can poll the `latest` URL, say every 10 minutes, to index new/updated documents. Of course, it should first fetch the collection top-level URL, in case the `latest` URL has changed :)
 
-The first document, `file/one.pdf` (applying the `data/{id}` template, it resolves to `https://example.com/foo/data/file/one.pdf`), returns:
+The first document, `12741` (applying the `data/{id}.json` template, it resolves to `https://example.com/foo/data/12741.json`), returns:
 ```json
 {
   "id": "file/one.pdf",
