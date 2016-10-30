@@ -55,17 +55,17 @@ For the current URL scheme of hoover-snoop, the metadata URL for collection `foo
 }
 ```
 
-This leaves open the question of viewing OCRed documents and downloading `.msg` emails as `.eml`. Perhaps they should be returned as an extra top-level object in the digest response:
+This leaves open the question of viewing original documents, OCRed files, and downloading `.msg` emails as `.eml`. Perhaps they should be returned as an extra top-level object in the digest response:
 ```json
 {
   "id": "1234",
   "modified": "2016-10-30T15:04:05.801Z",
   "digest": "...",
   "views": {
-    "Raw": "doc/1234/raw/email_807321.msg",
+    "raw": "doc/1234/raw/email_807321.msg",
     "OCR source 1": "doc/1234/ocr/s1",
     "OCR source 2": "doc/1234/ocr/s2",
-    "Download as .eml": "doc/1234/eml/email_807321.eml"
+    "as .eml": "doc/1234/eml/email_807321.eml"
   }
 }
 ```
