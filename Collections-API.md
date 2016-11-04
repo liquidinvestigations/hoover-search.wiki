@@ -67,7 +67,7 @@ We still need to serve original documents, OCRed files, and `.msg` emails as `.e
     {"slug": "raw", "name": "Raw", "url": "1234/raw/email_807321.msg"},
     {"slug": "ocr-s1", "name": "OCR source 1", "url": "1234/ocr/s1"},
     {"slug": "ocr-s2", "name": "OCR source 2", "url": "1234/ocr/s2"},
-    {"slug": "eml", "name": "Raw", "url""as .eml": "1234/eml/email_807321.eml"}
+    {"slug": "eml", "name": "As .eml", "url": "1234/eml/email_807321.eml"}
   ]
 }
 ```
