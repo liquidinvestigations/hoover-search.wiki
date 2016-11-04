@@ -80,6 +80,6 @@ In order to support large static collections, we must allow the files to be orga
 {
   "name": "Romanian Official Gazette",
   "id_pattern": "^mof(?P<part>\\d)_(?P<year>\\d{4})_",
-  "data_urls": "mof{part}/{year}/{id}.json"
+  "data_urls": "data/mof{part}/{year}/{id}.json"
 }
 ```
