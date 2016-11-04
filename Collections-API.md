@@ -1,5 +1,6 @@
 This is a proposal for a new API between hoover-search and hoover-snoop, so that hoover-search does the elasticsearch indexing, by querying a simple api provided by hoover-snoop. This opens up the possibility of implementing other dynamic collections without snoop, e.g. a database containing the output of a scraper. The API is designed so that it can be implemented using static files.
 
+### An example
 When configuring a new collection in hoover-search, one must provide a name and a URL:
 ```shell
 ./manage.py addcollection foo https://example.com/foo/
@@ -45,6 +46,7 @@ The first document, `12741` (applying the `data/{id}.json` template, it resolves
 
 hoover-search will send the `digest` object to elasticsearch. The index will be `foo` (by default, the collection's slug, but it can be customized), the document type will be `hooverdoc`, and the id will be `file/one.pdf`.
 
+### Implementation in snoop
 For the current URL scheme of hoover-snoop, the metadata URL for collection `foo` can be `http://localhost:8000/foo/`:
 ```json
 {
@@ -55,7 +57,8 @@ For the current URL scheme of hoover-snoop, the metadata URL for collection `foo
 }
 ```
 
-This leaves open the question of viewing original documents, OCRed files, and downloading `.msg` emails as `.eml`. Perhaps they should be returned as an extra top-level list in the digest response:
+### Other views into the documents
+We still need to serve original documents, OCRed files, and `.msg` emails as `.eml`. Perhaps they should be returned as an extra top-level list in the digest response:
 ```json
 {
   "id": "1234",
