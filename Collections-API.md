@@ -20,7 +20,7 @@ GET on that URL returns a JSON document with metadata:
 ```json
 {
   "documents": [
-    {"id": "12742": "updated": "2016-10-30T15:04:05.801Z"},
+    {"id": "12742", "updated": "2016-10-30T15:04:05.801Z"},
     {"id": "12741", "updated": "2016-10-30T15:04:04.320Z"}
   ],
   "next": "latest?from=2016-10-30T15:03:01.983Z"
