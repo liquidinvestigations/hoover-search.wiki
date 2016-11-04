@@ -33,7 +33,7 @@ The first document, `12742` (applying the `data/{id}.json` template, it resolves
 ```json
 {
   "id": "file/two.pdf",
-  "modified": "2016-10-30T15:04:05.801Z",
+  "updated": "2016-10-30T15:04:05.801Z",
   "digest": {
     "filename": "file/two.pdf",
     "tilte": "metadata extracted by tika",
