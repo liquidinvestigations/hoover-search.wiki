@@ -19,24 +19,23 @@ GET on that URL returns a JSON document with metadata:
 `latest` (which resolves to `https://example.com/foo/latest`) returns a list of documents:
 ```json
 {
-  "timestamp": "2016-10-30T15:04:05.801Z",
-  "documents": {
-    "12741": "2016-10-30T15:04:04.320Z",
-    "12742": "2016-10-30T15:04:05.801Z"
-  },
+  "documents": [
+    {"id": "12742": "updated": "2016-10-30T15:04:05.801Z"},
+    {"id": "12741", "updated": "2016-10-30T15:04:04.320Z"}
+  ],
   "next": "latest?from=2016-10-30T15:03:01.983Z"
 }
 ```
 
 hoover-search can poll the `latest` URL, say every 10 minutes, to index new/updated documents. Of course, it should first fetch the collection top-level URL, in case the `latest` URL has changed :)
 
-The first document, `12741` (applying the `data/{id}.json` template, it resolves to `https://example.com/foo/data/12741.json`), returns:
+The first document, `12742` (applying the `data/{id}.json` template, it resolves to `https://example.com/foo/data/12742.json`), returns:
 ```json
 {
-  "id": "file/one.pdf",
+  "id": "file/two.pdf",
   "modified": "2016-10-30T15:04:05.801Z",
   "digest": {
-    "filename": "file/one.pdf",
+    "filename": "file/two.pdf",
     "tilte": "metadata extracted by tika",
     "text": "body text extracted by tika",
     "... other fields ...": "..."
@@ -44,7 +43,7 @@ The first document, `12741` (applying the `data/{id}.json` template, it resolves
 }
 ```
 
-hoover-search will send the `digest` object to elasticsearch. The index will be `foo` (by default, the collection's slug, but it can be customized), the document type will be `hooverdoc`, and the id will be `file/one.pdf`.
+hoover-search will send the `digest` object to elasticsearch. The index will be `foo` (by default, the collection's slug, but it can be customized), the document type will be `hooverdoc`, and the id will be `file/two.pdf`.
 
 ### Implementation in snoop
 For the current URL scheme of hoover-snoop, the metadata URL for collection `foo` can be `http://localhost:8000/foo/`:
