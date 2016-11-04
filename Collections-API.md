@@ -72,3 +72,14 @@ We still need to serve original documents, OCRed files, and `.msg` emails as `.e
   ]
 }
 ```
+
+### Regular expressions in data URLs
+In order to support large static collections, we must allow the files to be organized into folders. Take for instance the MOFs collection (Romanian Official Gazette). A document's ID, `mof4_2016_3155`, tells us the part (`4` - registry of companies), the year (`2016`), and serial number (`3155`). It would be found at a path like `mof4/2016/mof4_2016_3155.pdf`. Therefore, we can make use of the ID structure to define the data URL, using regular expressions:
+
+```json
+{
+  "name": "Romanian Official Gazette",
+  "id_pattern": "^mof(?P<part>\\d)_(?P<year>\\d{4})_",
+  "data_urls": "mof{part}/{year}/{id}.json"
+}
+```
