@@ -20,8 +20,8 @@ GET on that URL returns a JSON document with metadata:
 ```json
 {
   "documents": [
-    {"id": "12742", "updated": "2016-10-30T15:04:05.801Z"},
-    {"id": "12741", "updated": "2016-10-30T15:04:04.320Z"}
+    {"id": "12742", "version": "2016-10-30T15:04:05.801Z"},
+    {"id": "12741", "version": "2016-10-30T15:04:04.320Z"}
   ],
   "next": "latest?from=2016-10-30T15:03:01.983Z"
 }
@@ -32,8 +32,8 @@ hoover-search can poll the `latest` URL, say every 10 minutes, to index new/upda
 The first document, `12742` (applying the `data/{id}.json` template, it resolves to `https://example.com/foo/data/12742.json`), returns:
 ```json
 {
-  "id": "file/two.pdf",
-  "updated": "2016-10-30T15:04:05.801Z",
+  "id": "12742",
+  "version": "2016-10-30T15:04:05.801Z",
   "digest": {
     "filename": "file/two.pdf",
     "tilte": "metadata extracted by tika",
@@ -42,6 +42,8 @@ The first document, `12742` (applying the `data/{id}.json` template, it resolves
   }
 }
 ```
+
+`id` must be the same as the requested document. `version` is an opaque string that will be compared in lexicographical order - UTC timestamps in ISO format work fine. A larger version value means the document was updated and should be reindexed. Once a reader encounters a known `(id, version)` pair, it can assume all the subsequent documents have been seen in a previous enumeration.
 
 hoover-search will send the `digest` object to elasticsearch. The index will be `foo` (by default, the collection's slug, but it can be customized), the document type will be `hooverdoc`, and the id will be `file/two.pdf`.
 
