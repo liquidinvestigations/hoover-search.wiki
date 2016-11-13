@@ -1,11 +1,12 @@
 # Hoover search batch API
 
 The idea is to facilitate searching for a large number of terms without
-hitting the rate limiter and with a decent accuracy.
+hitting the rate limiter and with a decent performance.
 
 The solution is to use the Elasticsearch `_msearch` endpoint with `count`
 operations, so the query will only return the hit count for each individual
 query, along with any aggregations that were requested.
+
 
 ## The request
 
