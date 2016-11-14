@@ -63,7 +63,7 @@ We still need to serve original documents, OCRed files, and `.msg` emails as `.e
 ```json
 {
   "id": "1234",
-  "modified": "2016-10-30T15:04:05.801Z",
+  "version": "2016-10-30T15:04:05.801Z",
   "digest": "...",
   "views": [
     {"slug": "raw", "name": "Raw", "url": "1234/raw/email_807321.msg"},
