@@ -12,6 +12,7 @@ The two apps might be installed on the same server, as well as the databases the
 * Python 3.4+ and `virtualenv` (strongly recommended)
 * PostgreSQL 9.x 
 * Elasticsearch 2.x 
+* Nginx or other HTTP server for remote connections managemenent
 
 # Prerequisites
 
