@@ -8,6 +8,7 @@ The two apps might be installed on the same server, as well as the databases the
 
 # Requirements
 
+* NodeJS 5+ including `npm`
 * Python 3.4 + `virtualenv` (strongly recommended)
 * PostgreSQL 9.x 
 * Elasticsearch 2.x 
