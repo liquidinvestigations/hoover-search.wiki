@@ -1,29 +1,47 @@
-### Filter search results
-- [ ] Filter by `date`, `filetype`, `language`, `gpg` (ui)
-- [ ] Make a new search every time the filters change (ui)
+## High Priority
+
+### Incremental updates (needed for the Liquid Investigations setup)
+- [ ] Management command that re-walks a collection to find files that are new / modified / deleted and adds them to the digest queue (snoop)
+
+### Filter search results (ui)
+- [ ] Create pill-like filters that can be manipulated in the search bar [like here](https://hypothes.is/search)
+- [ ] Make a new search every time the filters change
+- [ ] Select / De-select all collections
+- [ ] Filter by subfolder
+- [ ] Filter by email by sender/ receiver
+- [ ] Filter by filetype [boxes to tick for one or multiple filetypes before searching]
+- [ ] Filter by date or date range [date of file creation, date of email sent, date of file modification]
+- [ ] Filter by language
+- [ ] Filter for money related terms: IBAN, sum of money (USD, CHF, EUR etc) (use regex searches)
+- [ ] Filter for web address and related terms: telephone, website, email other contact info (use regex searches)
+
+### Deduplicate search results
+- [ ] Data migration to make `Document.sha1` unique and store all fields in another table named `DocumentInstance` [described here](https://gist.github.com/gabriel-v/cd406aaf4fcb6752a0062ad43c3e0ccf)
+- [ ] OR: Group results by hash (maybe use elasticsearch [field collapsing](https://www.elastic.co/guide/en/elasticsearch/guide/current/top-hits.html)?) (ui)
+- [ ] Display if a document is duplicated (ui)
+- [ ] Page to list all occurences of duplicates for a document (ui)
+
+### Unify search and document preview
+- [ ] Style the document preview (see mockups) (ui)
+- [ ] Render document tree (ui) mockups: [in search page](https://github.com/hoover/design/blob/master/v2/6_file-tree.png), [in document preview](https://github.com/hoover/design/blob/master/v2/7_original-file.png)
+
+### Batch search
+- [ ] implement for batch search (ui)
+
+## Normal Priority
 
 ### Visualize results
 - [x] pie chart by filetype
 - [ ] pie chart by language
 - [ ] date histogram
 
-### Unify search and document preview
-- [x] Serve json data for a document (snoop)
-- [x] Serve `doc.html` from ui so that documents are rendered by the front-end app (ui, search)
-- [ ] Style the document preview (see mockups) (ui)
-- [ ] Render document tree (ui) mockups: [in search page](https://github.com/hoover/design/blob/master/v2/6_file-tree.png), [in document preview](https://github.com/hoover/design/blob/master/v2/7_original-file.png)
-
 ### Vairous UI improvements
-- [ ] Separate scroll boxes for search results and document preview
+- [X] Separate scroll boxes for search results and document preview
 - [ ] Highlight the document that's currently being previewed
 - [ ] Click on the search icon to perform a search
 - [ ] For images, the document preview should load the image, if it's not too large
 - [ ] Make it easy to copy text from document preview
 - [ ] Embed hypothesis javascript snippet in document preview (ui)
-
-### Deduplicate search results
-- [ ] Group results by hash (maybe use elasticsearch [field collapsing](https://www.elastic.co/guide/en/elasticsearch/guide/current/top-hits.html)?) (ui)
-- [ ] Find all occurences of duplicates for a document (ui)
 
 ### Email threads
 - [ ] Tag all emails in a thread with the same ID (https://cr.yp.to/immhf/thread.html) (snoop)
@@ -39,16 +57,16 @@
 - [ ] Names of people and companies (ui)
 - [ ] Bank accounts, phone numbers (ui)
 
+
 ## Others
+
 - In the collections sidebar menu, show number of documents for each
 - Scan indexed files for viruses ([ClamAV](http://www.clamav.net)?)
-- Replace `rev` with timestamp of last digest; allow minor digest updates that don't change timestamp
-- Parents and containers
 - Generalize access to dataset repositories
 - Read files from HTTP server in addition to local filesystem (nginx/apache directory listing? WebDAV?) (snoop)
 - System metrics (load, cpu, swap, disk free, memory of various services) - use code from github.com/python-diamond/Diamond/tree/master/src/collectors
 - Collection access permissions - map groups instead of users (search)
-- Set `filetype` for image and video files (snoop)
+
 
 ### Datasets for demo server
 - [ ] 5secunde
@@ -74,7 +92,6 @@
 - Download emails as PDF
 
 ### Higher-order search (TBD)
-- Batch search
 - Use list of terms from external source (e.g. gist file)
 - Venn diagram to see overlap between sets of search results
 
@@ -88,7 +105,11 @@
 - How many documents; breakdown by filetype, language, document dates (a few buckets of values, for example: "2013, 2014, 2015" or "May, June, July, August 2015" or "26 to 29, July 2015"), source (e.g. if the collection contains news articles from multiple publishers)
 - How to download the whole collection or import it into your own hoover
 
-### Done
+## Done
+
+* ~~Set `filetype` for image and video files (snoop)~~
+* ~~Serve json data for a document (snoop)~~
+* ~~Serve `doc.html` from ui so that documents are rendered by the front-end app (ui, search)~~
 * ~~Make it easy to work on UI code using the demo server as backend~~
 * ~~Allow text selection in search results~~
 * ~~After choosing number of results from dropdown, auto-perform new search~~
