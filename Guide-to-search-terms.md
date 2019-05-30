@@ -55,8 +55,7 @@ Will return emails sent by `john.smith@example.com`.
 
 * `md5` - md5 checksum
 * `sha1` - sha1 checksum
-* `path` - full path of the file on disk, including folders and containers
-* `paths-part:"/path/to/folder"` - the path should be exact and it will find the folder on disk, including folders and containers
+* `path-parts:"/path/to/folder"` - the path should be exact and it will find the folder on disk, including folders and containers
 * `filename` - filename of the document, e.g. `invoice.pdf`
 * `lang` - language (not yet available)
 * `text` - all the text found in the file
