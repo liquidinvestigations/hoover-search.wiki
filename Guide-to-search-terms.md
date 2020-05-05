@@ -71,6 +71,12 @@ Will return emails sent by `john.smith@example.com`.
   values
 * `date` - modification date for documents and emails
 * `date-created` - creation date for documents
+* `ocr:true` - will only select documents with OCR data present
+
+Example: This searches for the text "Johnny Cash" in the OCR scans of .jpg files larger than 200KB.
+```
+filename:*.jpg size:>200000 ocr:true Johnny Cash
+```
 
 ### Date range
 Find documents (e.g. emails or PDFs) that were created in a certain time
@@ -83,7 +89,7 @@ are for closed intervals, while curly brackets (`{`, `}`) are for open
 intervals, so the query above includes documents from March 1 but not from
 April 1.
 
-### File type
+### Filter by file type
 Filter on file type.
 ```
 filetype:email
