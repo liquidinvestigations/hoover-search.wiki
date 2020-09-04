@@ -55,7 +55,8 @@ Will return emails sent by `john.smith@example.com`.
 
 * `md5` - md5 checksum
 * `sha1` - sha1 checksum
-* `path-parts:"/path/to/folder"` - the path should be exact and it will find the folder on disk, including folders and containers
+* `path-parts:"/path/to/folder"` - the path should be _exact_ and it will find the documents under that path, including folders and containers. Please copy/paste the "Path" variable from the directory's Meta field into the quotes.
+* `path-text:"*some part/of_the path//you remember*"` - search for the partial path `some part/of_the path//you remember`. Does not find partial words, so only search for full file names.
 * `filename` - filename of the document, e.g. `invoice.pdf`
 * `lang` - language (not yet available)
 * `text` - all the text found in the file
